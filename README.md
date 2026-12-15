@@ -35,6 +35,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 
 ## Color & Typography
 
+- [Best IG Captions Instagram Font Generator](https://bestigcaptions.com/instagram-font-generator/) – Generates copy-and-paste stylized Unicode text styles for social media profiles and posts.
 - [Coolors](https://coolors.co/) – Color palette generator.
 - [Color Hunt](https://colorhunt.co/) – Curated color palettes.
 - [Google Fonts](https://fonts.google.com/) – Free fonts from Google.
