@@ -63,6 +63,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - [Adobe XD](https://www.adobe.com/products/xd.html) – Prototyping and wireframing tool.
 - [Affinity Designer](https://affinity.serif.com/en-us/designer/) – Professional graphic design software.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
+- [Kite (kite.new)](https://kite.new) – Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## Inspiration
 
