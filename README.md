@@ -62,6 +62,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - [Sketch](https://sketch.com/) – Mac-based vector design tool.
 - [Adobe XD](https://www.adobe.com/products/xd.html) – Prototyping and wireframing tool.
 - [Affinity Designer](https://affinity.serif.com/en-us/designer/) – Professional graphic design software.
+- [Cape](https://cape.so/) — Mac design canvas for editing HTML and CSS layouts with coding agents.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
 
 ## Inspiration
