@@ -71,6 +71,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - [Awwwards](https://www.awwwards.com/) – Award-winning website designs.
 - [Land-book](https://land-book.com/) – Landing page inspiration.
 - [UI Movement](https://uimovement.com/) – Curated design inspiration.
+- [Design Details](https://designdetails.io/) – Hand-picked library of real website designs, with full-page captures, individual sections, and fonts and colours measured from the live pages.
 
 ## Wireframing & Prototyping
 
