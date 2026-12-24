@@ -114,6 +114,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - **[Awesome Figma](https://github.com/brandonhimpfen/awesome-figma)** – Figma-related plugins and resources.
 - **[Awesome Web Design](https://github.com/brandonhimpfen/awesome-web-design)** – Web design resources.
 - **[Awesome CSS](https://github.com/brandonhimpfen/awesome-css)** – Tools, libraries, and articles for CSS.
+- **[Awesome UI/UX Tools](https://github.com/aasavchauhan/awesome-design-tools)** – Curated UI/UX design tools with per-entry Free/Paid pricing labels across 16 categories.
   
 ## Contribute
 
