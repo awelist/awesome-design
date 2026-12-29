@@ -1,31 +1,29 @@
-# Awesome Design [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Design
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of awesome resources, tools, frameworks, and communities for all things design—UI, UX, product, interaction, and beyond.
 
-Whether you're a beginner, seasoned designer, or creative technologist, this list will help you discover top-notch resources and tools to elevate your design practice.
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-## Contents
+## Table of Contents
 
 - [Design Principles](#design-principles)
-- [Color & Typography](#color--typography)
+- [Color & Typography](#color-typography)
 - [UI/UX Design](#uiux-design)
 - [Design Systems](#design-systems)
 - [Design Tools](#design-tools)
 - [Inspiration](#inspiration)
-- [Wireframing & Prototyping](#wireframing--prototyping)
-- [Icons & Illustrations](#icons--illustrations)
+- [Wireframing & Prototyping](#wireframing-prototyping)
+- [Icons & Illustrations](#icons-illustrations)
 - [Learning Platforms](#learning-platforms)
-- [Communities & Events](#communities--events)
-- [Podcasts & Blogs](#podcasts--blogs)
+- [Communities & Events](#communities-events)
+- [Podcasts & Blogs](#podcasts-blogs)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of awesome resources, tools, frameworks, and communities for all things design—UI, UX, product, interaction, and beyond.
+
+Whether you're a beginner, seasoned designer, or creative technologist, this list will help you discover top-notch resources and tools to elevate your design practice.
 
 ## Design Principles
 
@@ -115,7 +113,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - **[Awesome Figma](https://github.com/brandonhimpfen/awesome-figma)** – Figma-related plugins and resources.
 - **[Awesome Web Design](https://github.com/brandonhimpfen/awesome-web-design)** – Web design resources.
 - **[Awesome CSS](https://github.com/brandonhimpfen/awesome-css)** – Tools, libraries, and articles for CSS.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -124,4 +122,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
