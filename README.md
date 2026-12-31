@@ -62,6 +62,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - [Adobe XD](https://www.adobe.com/products/xd.html) – Prototyping and wireframing tool.
 - [Affinity Designer](https://affinity.serif.com/en-us/designer/) – Professional graphic design software.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
+- [Repeatfolio](https://pankov-d.github.io/offline-helpers/tiles/) – Browser-based seamless pattern checker for previewing repeating image tiles, inspecting edge joins with seam guides and 1:1 zoom, and exporting PNG previews locally.
 
 ## Inspiration
 
